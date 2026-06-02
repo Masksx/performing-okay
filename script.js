@@ -18,8 +18,6 @@
     "games.html",
     "murmuration.html",
     "objectives.html",
-    "recording.html",
-    "collaborative-doc.html",
     "sources.html"
   ];
 
@@ -115,7 +113,7 @@
     var DATA = {
       scroll: {
         type: "harm",
-        verdict: "Spectator — reinforces harm",
+        verdict: "Spectator · reinforces harm",
         title: "Keep scrolling",
         text: "This keeps the bystander comfortable, but it leaves the main character alone. The spectator remains passive."
       },
@@ -133,13 +131,13 @@
       },
       private: {
         type: "care",
-        verdict: "Spect-actor — interrupts harm",
+        verdict: "Spect-actor · interrupts harm",
         title: "Privately check in with care",
         text: "This is a stronger intervention. The bystander becomes a spect-actor by choosing care instead of silence."
       },
       support: {
         type: "care",
-        verdict: "Spect-actor — interrupts harm",
+        verdict: "Spect-actor · interrupts harm",
         title: "Comment supportively and invite conversation",
         text: "This interrupts the public pattern. It shows others that vulnerability can be met with care rather than judgment."
       }
