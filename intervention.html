@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spect-Actor Intervention · Performing Okay</title>
+  <meta name="description" content="Choose an intervention and rehearse change as a spect-actor." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <nav class="nav-inner" aria-label="Primary">
+      <a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span> Performing Okay</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <ul class="nav-links" id="navlinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="feed.html">Feed</a></li>
+        <li><a href="analysis.html">Analysis</a></li>
+        <li><a href="joker.html">Joker</a></li>
+        <li><a href="intervention.html" class="active" aria-current="page">Intervention</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="murmuration.html">Murmuration</a></li>
+        <li><a href="objectives.html">Objectives</a></li>
+        <li><a href="recording.html">Recording</a></li>
+        <li><a href="collaborative-doc.html">Doc</a></li>
+        <li><a href="sources.html">Sources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="progress" aria-hidden="true">
+    <div class="progress-track"><div class="progress-fill"></div></div>
+    <div class="progress-label"></div>
+  </div>
+
+  <main id="main">
+    <section class="hero reveal" style="padding-bottom:6px;">
+      <p class="eyebrow">Your Turn in the Scene</p>
+      <h1>From Spectator to Spect-Actor</h1>
+      <p class="lead" style="margin:0 auto;">
+        A spect-actor is someone who does not only watch oppression happen. They step into the
+        situation, test an action, and rehearse change.
+      </p>
+    </section>
+
+    <section class="section reveal">
+      <h2>Choose an intervention</h2>
+      <p>Click an option to see how it plays out in the scene.</p>
+      <div class="choice-grid">
+        <button class="choice" data-choice="scroll" aria-pressed="false">
+          <span class="tag">Option 1</span>Keep scrolling
+        </button>
+        <button class="choice" data-choice="delete" aria-pressed="false">
+          <span class="tag">Option 2</span>Tell them to delete it
+        </button>
+        <button class="choice" data-choice="joke" aria-pressed="false">
+          <span class="tag">Option 3</span>Publicly make a joke
+        </button>
+        <button class="choice" data-choice="private" aria-pressed="false">
+          <span class="tag">Option 4</span>Privately check in with care
+        </button>
+        <button class="choice" data-choice="support" aria-pressed="false">
+          <span class="tag">Option 5</span>Comment supportively and invite conversation
+        </button>
+      </div>
+
+      <div class="result-card empty" id="result-card" role="status" aria-live="polite">
+        Select an option above to see the result of that intervention.
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2>Replayed Scene</h2>
+      <p>In Forum Theatre, we replay the scene — this time with a spect-actor stepping in.</p>
+      <div class="replay">
+        <div class="line original">
+          <span class="role">Original</span>
+          “I think I should delete it.”
+        </div>
+        <div class="line intervention">
+          <span class="role">Spect-actor intervention</span>
+          “You don’t have to delete honesty just because people are uncomfortable. I saw your
+          post and I care. Do you want to talk?”
+        </div>
+        <div class="line outcome">
+          <span class="role">Result</span>
+          “I still feel nervous, but I feel less alone.”
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="callout lav">
+        <span class="term">Spect-Actor</span>
+        <p style="margin:0;">
+          The shift is small but real: from watching the harm to interrupting it. Notice that
+          the strongest interventions do not erase the discomfort — they refuse to let the
+          person carry it alone.
+        </p>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Page navigation">
+      <a class="btn secondary" href="joker.html">← Joker</a>
+      <span class="spacer"></span>
+      <a class="btn" href="games.html">Next: TO Games →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>Performing Okay: A Social Media Murmuration · A Theatre of the Oppressed final project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

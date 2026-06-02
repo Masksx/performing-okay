@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Feed · Performing Okay</title>
+  <meta name="description" content="A fictional social media feed: performance vs reality." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <nav class="nav-inner" aria-label="Primary">
+      <a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span> Performing Okay</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <ul class="nav-links" id="navlinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="feed.html" class="active" aria-current="page">Feed</a></li>
+        <li><a href="analysis.html">Analysis</a></li>
+        <li><a href="joker.html">Joker</a></li>
+        <li><a href="intervention.html">Intervention</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="murmuration.html">Murmuration</a></li>
+        <li><a href="objectives.html">Objectives</a></li>
+        <li><a href="recording.html">Recording</a></li>
+        <li><a href="collaborative-doc.html">Doc</a></li>
+        <li><a href="sources.html">Sources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="progress" aria-hidden="true">
+    <div class="progress-track"><div class="progress-fill"></div></div>
+    <div class="progress-label"></div>
+  </div>
+
+  <main id="main">
+    <section class="hero reveal" style="padding-bottom:6px;">
+      <p class="eyebrow">The Creative Artifact</p>
+      <h1>The Feed: Performance vs Reality</h1>
+      <p class="lead" style="margin:0 auto;">
+        Read this fictional feed like a scene. Notice what is rewarded, what is hidden,
+        and the thin veil between how the student feels and how they perform.
+      </p>
+    </section>
+
+    <section class="section reveal">
+      <div class="callout" style="max-width:560px; margin:0 auto;">
+        <span class="term">The Character</span>
+        <p style="margin:0;">
+          <strong>@student_in_progress</strong> — real feeling: overwhelmed, isolated, and
+          afraid to be judged. They want to be honest. The feed will decide what that costs.
+        </p>
+      </div>
+    </section>
+
+    <!-- THE FEED -->
+    <section class="feed" aria-label="Fictional social media feed">
+
+      <!-- Honest post -->
+      <article class="post reveal" aria-label="Original honest post">
+        <div class="post-head">
+          <div class="avatar" aria-hidden="true">SP</div>
+          <div class="meta">
+            <div class="uname">@student_in_progress</div>
+            <div class="sub">2m · the honest version</div>
+          </div>
+        </div>
+        <div class="post-body">
+          “I feel like I’m falling behind and I don’t know how to talk about it.”
+        </div>
+        <div class="post-actions">
+          <span class="like-count">12 likes</span>
+          <span>4 comments</span>
+        </div>
+
+        <div class="comments" aria-label="Comments">
+          <div class="comment">
+            <div class="avatar" style="background:linear-gradient(135deg,#b06a3a,#caa06f)" aria-hidden="true">AP</div>
+            <div class="bubble"><span class="cname">@always_positive</span>Everyone is stressed. You’re not special.</div>
+          </div>
+          <div class="comment">
+            <div class="avatar" style="background:linear-gradient(135deg,#4f6db8,#7d93cc)" aria-hidden="true">IF</div>
+            <div class="bubble"><span class="cname">@image_first</span>This is kind of embarrassing to post.</div>
+          </div>
+          <div class="comment">
+            <div class="avatar" style="background:linear-gradient(135deg,#8b7fb5,#b0a6d2)" aria-hidden="true">FM</div>
+            <div class="bubble"><span class="cname">@friendmaybe</span>Maybe delete this before people see it.</div>
+          </div>
+          <div class="comment">
+            <div class="avatar" style="background:linear-gradient(135deg,#6f6a66,#9a9590)" aria-hidden="true">SB</div>
+            <div class="bubble"><span class="cname">@scrollingby</span>I saw this but didn’t know what to say.</div>
+          </div>
+          <div class="comment algo">
+            <div class="avatar" style="background:linear-gradient(135deg,#232f48,#4a5a7d)" aria-hidden="true">⚙︎</div>
+            <div class="bubble"><span class="cname">@algorithm_voice</span>Posts like this usually do not perform well.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Inner thought -->
+      <div class="inner-thought reveal" role="note">
+        <span class="label">Inner thought</span>
+        “Maybe they’re right. Maybe honesty is too much. Maybe I should just post something normal.”
+      </div>
+
+      <div class="feed-divider reveal">— the post is deleted · a new one is drafted —</div>
+
+      <!-- Performed happy post -->
+      <article class="post reveal" aria-label="Replacement performed post">
+        <div class="post-head">
+          <div class="avatar" aria-hidden="true">SP</div>
+          <div class="meta">
+            <div class="uname">@student_in_progress</div>
+            <div class="sub">just now · the performed version</div>
+          </div>
+        </div>
+        <div class="post-body happy">
+          “Life is good. No bad days. ✨”
+        </div>
+        <div class="post-actions">
+          <span class="like-count"><span id="happy-likes">0</span> likes</span>
+          <span>and counting…</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Reveal interaction -->
+    <section class="section center reveal" style="margin-top:34px;">
+      <button class="btn large" id="reveal-btn">Reveal what changed</button>
+      <div class="callout lav" id="reveal-box" hidden tabindex="-1"
+           role="region" aria-live="polite"
+           style="max-width:560px; margin:22px auto 0; text-align:left;">
+        <span class="term">What changed</span>
+        <p style="margin:0;">
+          The honest post disappeared. The performance was rewarded. The real feeling stayed hidden.
+        </p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="callout">
+        <span class="term">The Veil · Performativity vs Reality</span>
+        <p style="margin:0;">
+          This page shows the veil between performativity and reality. The feed teaches the
+          student that vulnerability is a liability and performance is currency — so the
+          honest self goes quiet while the curated self collects likes.
+        </p>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Page navigation">
+      <a class="btn secondary" href="index.html">← Home</a>
+      <span class="spacer"></span>
+      <a class="btn" href="analysis.html">Next: Oppression Analysis →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>Performing Okay: A Social Media Murmuration · A Theatre of the Oppressed final project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
